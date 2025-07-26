@@ -36,14 +36,20 @@
 
 ---
 
-## 📂 문서 목차
+## 📂 프로젝트 구조
 
-- 📐 [[Git-Convention]] - Git 커밋, 브랜치, HTML/CSS 네이밍 규칙
-- 📄 [[Requirements]] - 기능 요구사항 명세서
-- ✅ [[Features]] - 실제 구현 기능 정리
-- 📁 [[File-Structure]] - 폴더 구조 및 네이밍 규칙
-- ⚙️ [[Tech-Stack]] - 기술 스택 및 개발 방향
-- 📝 [[Meeting-Notes]] - 날짜별 회의록
+├── public
+│   ├── fonts
+│   ├── img
+│   └── favicon.png
+├── src
+│   ├── components
+│   ├── pages
+│   │   └── home.html
+│   ├── scripts
+│   └── styles
+│       └── style.css
+├── main.js
 
 ---
 
@@ -53,4 +59,15 @@
 - **주요 기능**: 날씨 / 메모 / TODO / 즐겨찾기 / 팝오버
 - **기술 스택**: HTML5, CSS3, JavaScript(ES6+), IndexedDB, Vite
 - **특징**: 외부 라이브러리 최소화, 바닐라 JavaScript 중심 개발
+
+---
+
+## 🔧 주요 기능
+- 🌤️ 날씨 및 시간 알림
+- 🔗 즐겨찾기 링크 관리
+- ✅ TODO 리스트
+- 📝 메모 기능
+- 📆 캘린더 기능
+
+👉 [전체 기능 설명 보기](./features.md)
 
