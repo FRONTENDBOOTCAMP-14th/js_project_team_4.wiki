@@ -38,6 +38,7 @@
 
 ## 📂 프로젝트 구조
 
+```
 ├── public
 │   ├── fonts
 │   ├── img
@@ -50,6 +51,7 @@
 │   └── styles
 │       └── style.css
 ├── main.js
+```
 
 ---
 
