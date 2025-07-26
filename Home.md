@@ -30,9 +30,9 @@
 
 ## 🔗 주요 링크
 
-- 🌐 **배포 링크**: [https://vanilajs4.netlify.app/](https://vanilajs4.netlify.app/)
-- 🧠 **Notion 기획서**: [https://www.notion.so/4-23473873401a8012ad6ce17cad1115f4](https://www.notion.so/4-23473873401a8012ad6ce17cad1115f4)
-- 🎨 **Figma 디자인 시안**: [https://www.figma.com/design/rdYgu8UeTCj0NgzZobih7X/Dashboard?node-id=0-1&p=f&m=dev](https://www.figma.com/design/rdYgu8UeTCj0NgzZobih7X/Dashboard?node-id=0-1&p=f&m=dev)
+- **배포 링크**: [https://vanilajs4.netlify.app/](https://vanilajs4.netlify.app/)
+- **Notion 기획서**: [https://www.notion.so/4-23473873401a8012ad6ce17cad1115f4](https://www.notion.so/4-23473873401a8012ad6ce17cad1115f4)
+- **Figma 디자인 시안**: [https://www.figma.com/design/rdYgu8UeTCj0NgzZobih7X/Dashboard?node-id=0-1&p=f&m=dev](https://www.figma.com/design/rdYgu8UeTCj0NgzZobih7X/Dashboard?node-id=0-1&p=f&m=dev)
 
 ---
 
