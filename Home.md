@@ -21,9 +21,9 @@
 
 | 이름 | 역할 | 담당 기능 |
 |------|------|-------------|
-| 석정일 | 팀장 | 스크럼 회의, 문서화, 시안 디자인, 버튼 UI, 링크 기능 |
-| 안동원 | 팀원 | 날씨 기능, API 연동, 배경 이미지 변경, 로그인 기능 |
-| 이성은 | 팀원 | TODO 리스트, 헤더 및 검색창, 공룡게임 |
+| 석정일 | 팀장 | 스크럼 회의, 문서화, 시안 디자인, 버튼 UI, 링크 기능 구현 |
+| 안동원 | 팀원 | 날씨 기능, 로그인 기능 |
+| 이성은 | 팀원 | TODO 리스트, 헤더 및 검색창, 공룡게임 구현 |
 | 성정은 | 팀원 | 메모 기능 구현 |
 
 ---
@@ -33,6 +33,7 @@
 - **배포 링크**: [https://vanilajs4.netlify.app/](https://vanilajs4.netlify.app/)
 - **Notion 기획서**: [https://www.notion.so/4-23473873401a8012ad6ce17cad1115f4](https://www.notion.so/4-23473873401a8012ad6ce17cad1115f4)
 - **Figma 디자인 시안**: [https://www.figma.com/design/rdYgu8UeTCj0NgzZobih7X/Dashboard?node-id=0-1&p=f&m=dev](https://www.figma.com/design/rdYgu8UeTCj0NgzZobih7X/Dashboard?node-id=0-1&p=f&m=dev)
+- **유튜브 시연 영상**: [https://www.youtube.com/watch?v=arSlvi06PK0](https://www.youtube.com/watch?v=arSlvi06PK0)
 
 ---
 
@@ -68,6 +69,7 @@
 
 ## 🔧 주요 기능
 - 🌤️ 날씨 및 시간 알림
+- 📌 구글 oauth 로그인
 - 🔗 즐겨찾기 링크 관리
 - ✅ TODO 리스트
 - 📝 메모 기능
